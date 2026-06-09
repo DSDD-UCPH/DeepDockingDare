@@ -58,3 +58,6 @@ This DDD repository contains:
 * Chai-1
 * HelixFold3
 * Protenix
+
+Some preliminary results (note: previous releases of HelixFold3 and Protenix)
+![Preliminary Results](figures/prelim_results.png)
